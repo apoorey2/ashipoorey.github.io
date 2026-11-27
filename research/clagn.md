@@ -1,4 +1,3 @@
-
 ---
 layout: page
 title: Changing-Look AGN Transitions with ZTF Light Curves
