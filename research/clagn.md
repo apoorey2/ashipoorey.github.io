@@ -42,7 +42,7 @@ The primary objective of this project is to construct a realistic set of simulat
 - Processing observational light curves through photometric quality filtering and sigma-clipping.
 - Incorporating observational noise and photometric uncertainties into simulated light curves.
 
-![Simulated Light Curves with Observational Gaps](../assets/obs_gaps.png)
+![Simulated Light Curves with Observational Gaps](../assets/obsgaps.png)
 
 *Simulated AGN light curves incorporating actual ZTF observation times to reproduce realistic observational sampling and gaps.*
 
