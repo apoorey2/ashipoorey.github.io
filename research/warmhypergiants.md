@@ -1,9 +1,13 @@
 ---
 layout: page
-title: Warm Hypergiants Photometric Variability
+title: Photometric Variability and Mass Loss in Evolved Massive Stars
 ---
 
-Investigating whether WHG exhibit long-term periodicity in their brightness variations with amplitudes large enough to potentially drive episodes of mass loss and evolutionary change. 
+Investigating the photometric variability, pulsation mechanisms, and episodic mass loss of evolved massive stars to better understand their late-stage stellar evolution.
+
+## Warm Hypergiants: Photometric Variability
+
+Investigating whether warm hypergiants (WHGs) exhibit long-term periodicity in their brightness variations with amplitudes large enough to potentially drive episodes of mass loss and evolutionary change.
 
 Poster Presentations:
 - CAURS 2026
