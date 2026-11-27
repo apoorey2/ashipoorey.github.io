@@ -29,8 +29,9 @@ layout: page
 ### RESEARCH
 
 - [Using Machine Learning to Discover Fading Black Holes/AGN @ STScI](research/stsci-ml)
-- [Photometric Variability of Warm Hypergiants in M31 & M33](research/warmhypergiants)
+- [Photometric Variability and Mass Loss in Evolved Massive Stars](research/warmhypergiants)
 - [RUWE-Based Pipeline for Inferring Planetary Companions from Gaia DR3](research/gaia)
+- [Changing-Look AGN Light Curves](research/clagn)
 
 ### INDUSTRY EXPERIENCE
 - [QuantCAD – Quantum Physics Intern](industry/quantcad)
